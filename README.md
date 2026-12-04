@@ -1,6 +1,6 @@
 [![UC Berkeley M.E.T.](https://img.shields.io/badge/🐻%20-UC%20Berkeley%20M.E.T.-003262?style=flat&labelColor=FDB515)](https://met.berkeley.edu/)
 ![EECS + Business](https://img.shields.io/badge/EECS%20+%20Business-6E6E6E?style=flat)
 
-Co-Founder of [**TradeForm**](https://trade-form.com).
+Co-Founder of [**TradeForm**](https://trade-form.com)
 
-[**My Website**](https://kedaar.dev).
+[**My Website**](https://kedaar.dev)
